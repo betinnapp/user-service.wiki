@@ -32,3 +32,19 @@ Response:
     "work": true
 }
 ```
+
+GET /user/me
+
+```JSON
+{
+    "id": null,
+    "firstName": null,
+    "lastName": null,
+    "shortName": null,
+    "email": null,
+    "birthDate": null,
+    "work": null,
+    "preferences": null,
+    "token": null
+}
+```
