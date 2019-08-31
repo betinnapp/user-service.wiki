@@ -27,9 +27,9 @@ Response:
     "shortName": "vitor",
     "email": "vitor",
     "birthDate": "1995-10-10T00:00:00.000+0000",
-    "preferences": null,
-    "token": "a2af6fa0-ac62-4410-8660-28f400965f12",
     "work": true
+    "preferences": null,
+    "token": "a2af6fa0-ac62-4410-8660-28f400965f12"
 }
 ```
 
@@ -37,14 +37,14 @@ GET /user/me
 
 ```JSON
 {
-    "id": null,
-    "firstName": null,
-    "lastName": null,
-    "shortName": null,
-    "email": null,
-    "birthDate": null,
-    "work": null,
+    "id": "2689b85c-9d7f-4311-b0f9-ecd8de0bc321",
+    "firstName": "vitor",
+    "lastName": "marques",
+    "shortName": "vitor",
+    "email": "vitor",
+    "birthDate": "1995-10-10T00:00:00.000+0000",
+    "work": true
     "preferences": null,
-    "token": null
+    "token": "a2af6fa0-ac62-4410-8660-28f400965f12"
 }
 ```
