@@ -9,7 +9,7 @@ Request:
     "firstName": "vitor",
     "lastName": "marques",
     "shortName": "vitor",
-	"password": "vitor",
+    "password": "vitor",
     "email": "vitor",
     "birthDate": "1995-10-10",
     "preferences": null,
